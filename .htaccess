@@ -1,0 +1,4 @@
+RewriteEngine On
+RewriteRule ^(?:app|bootstrap|config|database|frontend|routes|storage|tests|vendor)(?:/|$) - [F,L,NC]
+RewriteRule (^|/)\.|^(?:artisan|composer\.(?:json|lock)|README\.md)$ - [F,L,NC]
+RewriteRule ^$ public/ [R=302,L]
